@@ -1,2 +1,2 @@
 # ExampleDemo
-A demo to learn git
+A demo program to learn git
